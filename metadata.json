@@ -1,0 +1,6 @@
+{
+  "name": "ПЕПЕЛ — Кальянная и чайный лаунж",
+  "description": "Архитектурный лаунж в тёмном дереве и камне. Более 120 позиций авторского табака, китайский чай проливом и камерные вечера без суеты.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

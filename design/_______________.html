@@ -1,0 +1,1005 @@
+<!DOCTYPE html><html lang="ru" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПЕПЕЛ — Кальянная и чайный лаунж</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6973ad6d782fd425===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#FFB95F',
+        'on-secondary': '#472A00',
+        'secondary-container': '#EE9800',
+        'on-secondary-container': '#5B3800',
+        'tertiary': '#74D8BD',
+        'on-tertiary': '#00382D',
+        'tertiary-container': '#00836C',
+        'on-tertiary-container': '#EEFFF7',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#161212',
+        'on-background': '#EAE0E0',
+        'surface': '#161212',
+        'surface-dim': '#161212',
+        'surface-bright': '#3D3838',
+        'surface-container-lowest': '#110D0D',
+        'surface-container-low': '#1F1A1A',
+        'surface-container': '#231E1E',
+        'surface-container-high': '#2E2929',
+        'surface-container-highest': '#393333',
+        'on-surface': '#EAE0E0',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#EAE0E0',
+        'inverse-on-surface': '#342F2F',
+        'inverse-primary': '#732EE4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Rubik"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Rubik"', 'sans-serif'],
+        'mono': ['"Rubik"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&amp;family=Rubik:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Floating Island Header -->
+    <header class="fixed top-4 inset-x-0 z-40 px-gutter-md lg:px-page-margin pointer-events-none">
+      <div class="max-w-7xl mx-auto relative pointer-events-auto">
+        <div class="px-gutter-lg py-3 rounded-lg bg-surface-container-lowest/90 border border-outline-variant flex items-center justify-between gap-gutter-md">
+          <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded">
+            <span class="w-2.5 h-2.5 rounded-full bg-primary-container" aria-hidden="true"></span>
+            <span class="font-display text-headline-md text-on-surface tracking-wide">ПЕПЕЛ</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Открыть меню навигации" aria-expanded="false" aria-controls="island-nav" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <nav id="island-nav" aria-label="Основная навигация" hidden class="mt-gutter-sm ml-auto w-full sm:w-72 p-gutter-md rounded-lg bg-surface-container-lowest/95 border border-outline-variant flex flex-col gap-gutter-xs">
+          <a href="#menu" class="px-gutter-md py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">Меню и карта</a>
+          <a href="#zones" class="px-gutter-md py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">Залы</a>
+          <a href="#promos" class="px-gutter-md py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">Акции</a>
+          <a href="#faq" class="px-gutter-md py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">Вопросы и ответы</a>
+          <a href="#location" class="px-gutter-md py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">Как добраться</a>
+          <button type="button" data-open-booking class="mt-gutter-xs w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-primary-container text-on-primary-container hover:opacity-90 font-label text-label-lg transition-colors duration-state-change">
+            Забронировать стол
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Full-Screen Hero Section -->
+      <section class="relative min-h-screen flex items-center overflow-hidden border-b border-outline-variant bg-surface-container-lowest">
+        <div class="absolute inset-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDD4MLUqTuFuD-v5I5xso6V9ig4XX_4VdgDoqWmjQx1NrY99nSpwpCO5Pa7TKF8LzWXz7ntOfAgkt83aOLPrFJZyBTDbak61C3pgTPbPNzsZ_B1YnxCrV2Hp7yfPuXiE1quP8w-FBZ27rKBI-gb8lbYYVh6S7AWK7R47eWfg5HUowphoa-HEjitg6LFKhM8JtJUuHemKuqtjXRaIKE-D8Bh-OZzIdEJ-EsXDA0UmP9q9bv8wZx5" alt="Интерьер кальянной ПЕПЕЛ в тёмных тонах с мягким тёплым светом" class="w-full h-full object-cover opacity-70" data-stitch-original-src="fb2798c999bec9fe===../../images/hero_lounge.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface/95 via-surface/70 to-surface/25"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface/35"></div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-24">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+              Искусство тихого дыма и выдержанного вкуса
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Архитектурный лаунж в тёмном дереве и камне. Более 120 позиций авторского табака, китайский чай проливом и камерные вечера без суеты.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <button type="button" data-open-booking data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary-container text-on-primary-container hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_today</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Забронировать стол</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#menu" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Смотреть меню</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" class="py-16 lg:py-section border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+                Авторская карта и чайная церемония
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Подбираем крепость и профиль вкуса под ваше настроение: от мягких ягодных сочетаний до глубоких сигарных и хвойных блендов.
+              </p>
+            </div>
+
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="self-start md:self-auto">
+              <div role="tablist" aria-label="Категории меню" class="inline-flex flex-wrap gap-gutter-xs p-1 rounded bg-surface-container-lowest border border-outline-variant">
+                <button role="tab" id="tab-hookah" data-menu-tab="hookah" aria-selected="true" aria-controls="panel-hookah" tabindex="0" class="px-gutter-md py-2 rounded bg-primary-container text-on-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Кальяны</span>
+                </button>
+                <button role="tab" id="tab-tea" data-menu-tab="tea" aria-selected="false" aria-controls="panel-tea" tabindex="-1" class="px-gutter-md py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Чай и Бар</span>
+                </button>
+                <button role="tab" id="tab-snacks" data-menu-tab="snacks" aria-selected="false" aria-controls="panel-snacks" tabindex="-1" class="px-gutter-md py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Закуски</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 1: Hookahs -->
+          <div role="tabpanel" id="panel-hookah" aria-labelledby="tab-hookah" tabindex="0" class="flex flex-col gap-gutter-lg">
+            <!-- Strength Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Фильтр по крепости">
+              <span class="font-label text-label-sm text-outline mr-gutter-xs">Крепость:</span>
+              <button type="button" data-strength-filter="all" class="px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface border border-primary font-label text-label-sm transition-colors duration-state-change">Все миксы</button>
+              <button type="button" data-strength-filter="light" class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-sm transition-colors duration-state-change">Лёгкая</button>
+              <button type="button" data-strength-filter="medium" class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-sm transition-colors duration-state-change">Средняя</button>
+              <button type="button" data-strength-filter="strong" class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-sm transition-colors duration-state-change">Крепкая</button>
+            </div>
+
+            <div id="hookah-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- Card 1 -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-strength="medium" class="h-full flex flex-col justify-between p-gutter-lg rounded bg-surface-container-low border border-outline-variant gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Дымный Виноград</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary mt-gutter-xs">Средняя • Darkside / Musthave</p>
+                  </div>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">1 900 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Терпкий красный виноград, лист чёрной смородины и мягкий хвойный оттенок на глиняной чаше.
+                </p>
+              </article>
+
+              <!-- Card 2 -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-strength="light" class="h-full flex flex-col justify-between p-gutter-lg rounded bg-surface-container-low border border-outline-variant gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Белый Персик и Жасмин</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary mt-gutter-xs">Лёгкая • Daily Hookah / Element Air</p>
+                  </div>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">1 800 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Деликатный цветочный профиль с сочным персиком и лёгкой цитрусовой кислинкой на фанеле.
+                </p>
+              </article>
+
+              <!-- Card 3 -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-strength="strong" class="h-full flex flex-col justify-between p-gutter-lg rounded bg-surface-container-low border border-outline-variant gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Кедр и Чёрный Инжир</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary mt-gutter-xs">Крепкая • Tangiers / Satyr</p>
+                  </div>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">2 300 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Плотный сигарный лист с нотами копчёного инжира, древесной смолы и пряного кардамона.
+                </p>
+              </article>
+
+              <!-- Card 4 -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-strength="medium" class="h-full flex flex-col justify-between p-gutter-lg rounded bg-surface-container-low border border-outline-variant gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Пряный Грейпфрут</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary mt-gutter-xs">Средняя • Blackburn / Overdose</p>
+                  </div>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">1 900 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Горьковатая цедра красного грейпфрута, розмарин и капля лесной ягоды на прямотоке.
+                </p>
+              </article>
+
+              <!-- Card 5 -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-strength="strong" class="h-full flex flex-col justify-between p-gutter-lg rounded bg-surface-container-low border border-outline-variant gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Виски и Вишнёвая Кора</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary mt-gutter-xs">Крепкая • Trofimoff’s / Bonche</p>
+                  </div>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">2 600 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Выдержанный дуб, дикая вишня и тёплый табачный лист без искусственной сладости.
+                </p>
+              </article>
+
+              <!-- Card 6 -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-strength="light" class="h-full flex flex-col justify-between p-gutter-lg rounded bg-surface-container-low border border-outline-variant gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Груша в Бергамоте</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary mt-gutter-xs">Лёгкая • Spectrum / Sebero</p>
+                  </div>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">1 800 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Сладкая запечённая груша, чай Эрл Грей и тонкий медовый шлейф.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 2: Tea & Bar -->
+          <div role="tabpanel" id="panel-tea" aria-labelledby="tab-tea" tabindex="0" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-5 overflow-hidden rounded border border-outline-variant bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDatEb_8VCCb4BWxAgq4R09xzcE-KCQJa5RY0aufrNf1pfbUKcSu72nsVBrWnmSFTWnl562KUgUZj5bNQKM8vWMxt-yMb8tBochNn2_ag-wMuci11h62VH1z16uY6iGSaB4-Fv5igS1N70NQd83h_oZl_kqXh0ERvdFxcU7wN_8Za3n513Ox2JcUiHfzgLBI4YJ6_HpMQObL52QupBD95nyXtRUhDZuMiVpCNvuK8pefhlOROXqtQ" alt="Китайский чай улун в тёмной керамической посуде" class="w-full h-80 object-cover" data-stitch-original-src="ae4fa8a4e24d91be===../../images/tea_ceremony.jpg">
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Да Хун Пао</h3>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">950 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Утёсный улун сильной прожарки с нотами жареного ореха и карамели. Подача 800 мл на свече.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Шу Пуэр 2016</h3>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">1 100 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Глубокий землистый настой с древесным послевкусием. Идеально к крепким табакам.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Ежевика — Тимьян</h3>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">650 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Авторский домашний лимонад 450 мл на свежем пюре ежевики с веткой тимьяна.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Матча Тоник</h3>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">590 ₽</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Церемониальный зелёный чай Удзи с сухим цитрусовым тоником и льдом.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 3: Snacks -->
+          <div role="tabpanel" id="panel-snacks" aria-labelledby="tab-snacks" tabindex="0" hidden class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Сырное плато</h3>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">1 250 ₽</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Выдержанный пармезан, горгонзола, трюфельный мёд, пекан и инжир.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Брускетта с ростбифом</h3>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">780 ₽</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Тартин на закваске, томлёный ростбиф, вяленые томаты и соус тоннато.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-sm">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-on-surface">Шоколадный ганаш</h3>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">620 ₽</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Тёмный бельгийский шоколад 72% с морской солью и оливковым маслом.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Zones Switcher -->
+      <section id="zones" class="py-16 lg:py-section bg-surface-container-lowest border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+                Три пространства под разный ритм вечера
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Выберите зал, проверьте свободные слоты на сегодня и закрепите стол в один клик.
+              </p>
+            </div>
+
+            <!-- COMPONENT: tabs-with-icon -->
+            <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+              <div role="tablist" aria-label="Зоны лаунжа" class="inline-flex flex-wrap gap-gutter-sm">
+                <button role="tab" id="tab-zone-main" data-zone-tab="main" aria-selected="true" aria-controls="panel-zone-main" tabindex="0" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-surface-container-high text-on-surface border border-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">weekend</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Основной зал</span>
+                </button>
+                <button role="tab" id="tab-zone-vip" data-zone-tab="vip" aria-selected="false" aria-controls="panel-zone-vip" tabindex="-1" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">meeting_room</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">VIP-комната</span>
+                </button>
+                <button role="tab" id="tab-zone-veranda" data-zone-tab="veranda" aria-selected="false" aria-controls="panel-zone-veranda" tabindex="-1" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">deck</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Веранда</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Zone Panels -->
+          <div id="panel-zone-main" role="tabpanel" aria-labelledby="tab-zone-main" tabindex="0" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <div class="lg:col-span-7 overflow-hidden rounded border border-outline-variant bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWP_wOgmqtlFCq0QtwZLEzxM6HlHOm9izYF7sxG6K93LedlJ1d5tmMjCU_2e0Gxqeb5ol4gO7P3YkIvSOu6XLr7NUnWhb_OPM5yx6h48rjrr9VX3WiPCF-jhNH_U-q4pCf06myk2RQ8ZOyPe_bLgbJKY0LJ3jPs_BX72FGHPgvZprD5FRJZiz-rYaBfSQojFxs01mWYz6YYJzyOIuNDITMUZ9MnZ481pmmwnqvGEgyvNyNb-HOAEqALg" alt="Основной зал кальянной ПЕПЕЛ с кожаными диванами" class="w-full h-96 object-cover" data-stitch-original-src="13e689a8cae99028===../../images/zone_main_hall.jpg">
+            </div>
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-5 flex flex-col justify-between p-gutter-xl rounded bg-surface-container border border-outline-variant gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-secondary">Свободно 4 стола</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">2–6 гостей</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Основной зал</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Мягкие кожаные ложи с высокой звукоизоляцией, приглушённый свет медных светильников и бесшумная приточная вентиляция.
+                </p>
+                <div class="flex flex-col gap-gutter-xs pt-gutter-sm">
+                  <span class="font-label text-label-sm text-outline">Ближайшие свободные слоты сегодня:</span>
+                  <div class="flex flex-wrap gap-gutter-sm">
+                    <button type="button" data-quick-slot="Основной зал|Сегодня, 19:00" class="px-3 py-1.5 rounded bg-surface-container-low border border-outline-variant hover:border-primary font-mono text-mono-md text-on-surface tabular-nums transition-colors duration-state-change">19:00</button>
+                    <button type="button" data-quick-slot="Основной зал|Сегодня, 20:30" class="px-3 py-1.5 rounded bg-surface-container-low border border-outline-variant hover:border-primary font-mono text-mono-md text-on-surface tabular-nums transition-colors duration-state-change">20:30</button>
+                    <button type="button" data-quick-slot="Основной зал|Сегодня, 22:00" class="px-3 py-1.5 rounded bg-surface-container-low border border-outline-variant hover:border-primary font-mono text-mono-md text-on-surface tabular-nums transition-colors duration-state-change">22:00</button>
+                  </div>
+                </div>
+              </div>
+              <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">Без депозита</span>
+                <button type="button" data-select-zone="Основной зал" class="px-gutter-lg py-2.5 rounded bg-primary-container text-on-primary-container hover:opacity-90 transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Выбрать зал</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+
+          <div id="panel-zone-vip" role="tabpanel" aria-labelledby="tab-zone-vip" tabindex="0" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <div class="lg:col-span-7 overflow-hidden rounded border border-outline-variant bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvo5dnla_Trc6j31rMio_OMQ7-dXmoq9Eje1L5Ni8wXzKxLetBoFk6NfyM8U8RLyFzUL4Kwz4m9_deJI26syDNrHZHgRtvZj7p1iNzcnrcpHptmjTFH74FK2FFS1U70EgljgTPGZM-myXD6uF4Jmg_3za7aoIzGxACRnY3WaUcvwvKH-D4Q7glS2-CvoxVUwQoQYIh6ec-VUHxgRjJ5XGe4RSxv0_fap4Web64N40nAjbhtnEYaifT" alt="Приватная VIP-комната Кедр в тёмном орехе" class="w-full h-96 object-cover" data-stitch-original-src="fbe5e0bc2fb705a6===../../images/zone_vip_room.jpg">
+            </div>
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-5 flex flex-col justify-between p-gutter-xl rounded bg-surface-container border border-outline-variant gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-secondary">Свободна с 20:30</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">до 10 гостей</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">VIP-комната «Кедр»</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Изолированная комната с отдельной вытяжкой, экраном 75&#34;, PlayStation 5 Pro и персональным обслуживанием без посторонних глаз.
+                </p>
+                <div class="flex flex-col gap-gutter-xs pt-gutter-sm">
+                  <span class="font-label text-label-sm text-outline">Ближайшие свободные слоты сегодня:</span>
+                  <div class="flex flex-wrap gap-gutter-sm">
+                    <button type="button" data-quick-slot="VIP-комната «Кедр»|Сегодня, 20:30" class="px-3 py-1.5 rounded bg-surface-container-low border border-outline-variant hover:border-primary font-mono text-mono-md text-on-surface tabular-nums transition-colors duration-state-change">20:30</button>
+                    <button type="button" data-quick-slot="VIP-комната «Кедр»|Сегодня, 23:30" class="px-3 py-1.5 rounded bg-surface-container-low border border-outline-variant hover:border-primary font-mono text-mono-md text-on-surface tabular-nums transition-colors duration-state-change">23:30</button>
+                  </div>
+                </div>
+              </div>
+              <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">Депозит 8 000 ₽</span>
+                <button type="button" data-select-zone="VIP-комната «Кедр»" class="px-gutter-lg py-2.5 rounded bg-primary-container text-on-primary-container hover:opacity-90 transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Выбрать зал</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+
+          <div id="panel-zone-veranda" role="tabpanel" aria-labelledby="tab-zone-veranda" tabindex="0" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <div class="lg:col-span-7 overflow-hidden rounded border border-outline-variant bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrK5XkN4TOiI9i-N_dmZtKvkvds3UUw9DKswezBIsaFgyGfWORvcp24d3jTxj4hmWoyV0Coek45u97uYs51bYSBhAqnR31zubo2Gn4PzVeRvy4SPSPSvfH7BO0o4uBGgPYU2ts1CV_v8Ms42cPjHIGXoaAENEKZMgX-9mXhII1JETqGx0gIs5-5G3RxPqBbO-0TJlF0OurjCRnlFLP9dcX7biaC_1YLAxfd6t81n2LkAcbVS7Zig" alt="Крытая вечерняя веранда кальянной ПЕПЕЛ" class="w-full h-96 object-cover" data-stitch-original-src="bda94d724a592534===../../images/zone_veranda.jpg">
+            </div>
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-5 flex flex-col justify-between p-gutter-xl rounded bg-surface-container border border-outline-variant gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-secondary">Свободно 2 стола</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">2–4 гостя</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Крытая веранда</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Уютная терраса во внутреннем дворе с инфракрасным обогревом, тёплыми пледами и мягким светом фонарей.
+                </p>
+                <div class="flex flex-col gap-gutter-xs pt-gutter-sm">
+                  <span class="font-label text-label-sm text-outline">Ближайшие свободные слоты сегодня:</span>
+                  <div class="flex flex-wrap gap-gutter-sm">
+                    <button type="button" data-quick-slot="Крытая веранда|Сегодня, 19:00" class="px-3 py-1.5 rounded bg-surface-container-low border border-outline-variant hover:border-primary font-mono text-mono-md text-on-surface tabular-nums transition-colors duration-state-change">19:00</button>
+                    <button type="button" data-quick-slot="Крытая веранда|Сегодня, 22:00" class="px-3 py-1.5 rounded bg-surface-container-low border border-outline-variant hover:border-primary font-mono text-mono-md text-on-surface tabular-nums transition-colors duration-state-change">22:00</button>
+                  </div>
+                </div>
+              </div>
+              <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">Без депозита</span>
+                <button type="button" data-select-zone="Крытая веранда" class="px-gutter-lg py-2.5 rounded bg-primary-container text-on-primary-container hover:opacity-90 transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Выбрать зал</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promotions & Special Offers Section -->
+      <section id="promos" class="py-16 lg:py-section border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Акции и специальные предложения
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Особые условия для дневных визитов, компаний и именинников в кальянной ПЕПЕЛ.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-xl rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-sm text-secondary">Пн–Чт • 16:00 – 19:00</span>
+                  <span class="font-mono text-mono-md text-primary tabular-nums">−25%</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Дневной дым</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Любой кальян из классической линейки и чайник китайского чая по специальной дневной цене.
+                </p>
+              </div>
+              <button type="button" data-open-booking class="self-start font-label text-label-lg text-primary hover:underline">
+                Забронировать по акции
+              </button>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-xl rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-sm text-secondary">Каждый день</span>
+                  <span class="font-mono text-mono-md text-primary tabular-nums">В подарок</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Чайная пара к второму кальяну</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  При заказе второго кальяна на стол угощаем фирменным улуном Да Хун Пао или двумя домашними лимонадами.
+                </p>
+              </div>
+              <button type="button" data-open-booking class="self-start font-label text-label-lg text-primary hover:underline">
+                Выбрать стол
+              </button>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-xl rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-sm text-secondary">Именинникам</span>
+                  <span class="font-mono text-mono-md text-primary tabular-nums">−20%</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">День рождения в «ПЕПЕЛ»</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Скидка на весь чек в день рождения и три дня после. Действует и при бронировании VIP-комнаты «Кедр».
+                </p>
+              </div>
+              <button type="button" data-open-booking data-zone="VIP-комната «Кедр»" class="self-start font-label text-label-lg text-primary hover:underline">
+                Забронировать VIP
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="py-16 lg:py-section bg-surface-container-lowest border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Частые вопросы
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Короткие ответы о бронировании, правилах посещения и выборе табака.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <div class="rounded bg-surface-container-low border border-outline-variant">
+              <button type="button" data-faq-toggle aria-expanded="true" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-md text-left">
+                <span class="font-title text-title-md text-on-surface">Нужно ли бронировать стол заранее?</span>
+                <span class="material-symbols-outlined text-title-md text-secondary shrink-0 transition-transform duration-state-change rotate-180" aria-hidden="true">expand_more</span>
+              </button>
+              <div class="px-gutter-lg pb-gutter-lg">
+                <p class="font-body text-body-md text-on-surface-variant">
+                  В будни с 16:00 до 19:00 обычно есть свободные столы без записи. На вечер пятницы, субботы и для VIP-комнаты «Кедр» рекомендуем закрепить бронь за 2–3 часа.
+                </p>
+              </div>
+            </div>
+
+            <div class="rounded bg-surface-container-low border border-outline-variant">
+              <button type="button" data-faq-toggle aria-expanded="false" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-md text-left">
+                <span class="font-title text-title-md text-on-surface">Есть ли бестабачные или максимально лёгкие миксы?</span>
+                <span class="material-symbols-outlined text-title-md text-outline shrink-0 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </button>
+              <div hidden class="px-gutter-lg pb-gutter-lg">
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Да, в нашей карте всегда есть лёгкие линейки на чайном листе и фруктовых смесях. Мастер подберёт мягкую забивку без удара по горлу.
+                </p>
+              </div>
+            </div>
+
+            <div class="rounded bg-surface-container-low border border-outline-variant">
+              <button type="button" data-faq-toggle aria-expanded="false" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-md text-left">
+                <span class="font-title text-title-md text-on-surface">Можно ли принести свой алкоголь или торт на день рождения?</span>
+                <span class="material-symbols-outlined text-title-md text-outline shrink-0 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </button>
+              <div hidden class="px-gutter-lg pb-gutter-lg">
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Вы можете принести крепкие напитки при наличии чека (пробковый сбор 500 ₽ за бутылку) и праздничный торт — мы бесплатно подготовим подачу и приборы.
+                </p>
+              </div>
+            </div>
+
+            <div class="rounded bg-surface-container-low border border-outline-variant">
+              <button type="button" data-faq-toggle aria-expanded="false" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-md text-left">
+                <span class="font-title text-title-md text-on-surface">Какие документы нужны на входе?</span>
+                <span class="material-symbols-outlined text-title-md text-outline shrink-0 transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </button>
+              <div hidden class="px-gutter-lg pb-gutter-lg">
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Посещение лаунжа строго с 18 лет. При себе необходимо иметь оригинал паспорта или водительского удостоверения.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location on Yandex Maps Section -->
+      <section id="location" class="py-16 lg:py-section border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <div class="lg:col-span-5 p-gutter-xl rounded bg-surface-container-low border border-outline-variant flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="font-label text-label-sm text-secondary">Локация на Яндекс Картах</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+                Большая Никитская, 24/1
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Цокольный этаж во внутреннем дворе за чугунными воротами. Рядом есть городская парковка.
+              </p>
+
+              <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div class="flex items-center justify-between font-body text-body-sm">
+                  <span class="text-on-surface">м. Охотный Ряд</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">6 мин пешком</span>
+                </div>
+                <div class="flex items-center justify-between font-body text-body-sm">
+                  <span class="text-on-surface">м. Арбатская</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">8 мин пешком</span>
+                </div>
+                <div class="flex items-center justify-between font-body text-body-sm">
+                  <span class="text-on-surface">м. Тверская</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant tabular-nums">9 мин пешком</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-gutter-md pt-gutter-sm">
+              <a href="https://yandex.ru/maps" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary-container text-on-primary-container hover:opacity-90 font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span>Построить маршрут</span>
+              </a>
+              <button type="button" id="copy-address" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest font-label text-label-lg transition-colors duration-state-change">
+                Скопировать адрес
+              </button>
+            </div>
+          </div>
+
+          <!-- Dark Yandex Maps Interactive Widget -->
+          <div class="lg:col-span-7 relative min-h-96 rounded overflow-hidden border border-outline-variant bg-surface-container-lowest">
+            <svg viewBox="0 0 800 460" class="w-full h-full object-cover" role="img" aria-label="Схема проезда к кальянной ПЕПЕЛ на Яндекс Картах">
+              <rect width="800" height="460" fill="#110D0D"></rect>
+              <!-- City blocks -->
+              <rect x="40" y="40" width="190" height="120" rx="4" fill="#1F1A1A"></rect>
+              <rect x="270" y="30" width="210" height="130" rx="4" fill="#1F1A1A"></rect>
+              <rect x="520" y="40" width="240" height="120" rx="4" fill="#1F1A1A"></rect>
+              <rect x="40" y="200" width="180" height="210" rx="4" fill="#1F1A1A"></rect>
+              <rect x="270" y="200" width="220" height="110" rx="4" fill="#231E1E" stroke="#4A4455" stroke-width="1"></rect>
+              <rect x="530" y="200" width="230" height="210" rx="4" fill="#1F1A1A"></rect>
+              <rect x="270" y="340" width="220" height="80" rx="4" fill="#1F1A1A"></rect>
+
+              <!-- Streets -->
+              <path d="M0 180 L800 180" stroke="#2E2929" stroke-width="18"></path>
+              <path d="M250 0 L250 460" stroke="#2E2929" stroke-width="14"></path>
+              <path d="M505 0 L505 460" stroke="#2E2929" stroke-width="12"></path>
+              <path d="M0 325 L505 325" stroke="#2E2929" stroke-width="10"></path>
+
+              <!-- Street Labels -->
+              <text x="80" y="185" fill="#958DA1" font-family="PT Sans, sans-serif" font-size="13" font-weight="700">ул. Большая Никитская</text>
+              <text x="545" y="185" fill="#958DA1" font-family="PT Sans, sans-serif" font-size="12">Газетный пер.</text>
+              <text x="260" y="85" fill="#958DA1" font-family="PT Sans, sans-serif" font-size="12" transform="rotate(-90 260 85)">Тверской б-р</text>
+
+              <!-- Metro markers -->
+              <circle cx="670" cy="110" r="8" fill="#7C3AED"></circle>
+              <text x="686" y="114" fill="#EAE0E0" font-family="PT Sans, sans-serif" font-size="12" font-weight="700">М Охотный Ряд</text>
+              <circle cx="110" cy="370" r="8" fill="#FFB95F"></circle>
+              <text x="126" y="374" fill="#EAE0E0" font-family="PT Sans, sans-serif" font-size="12" font-weight="700">М Арбатская</text>
+
+              <!-- Lounge Pin -->
+              <circle cx="385" cy="245" r="28" fill="#7C3AED" fill-opacity="0.22"></circle>
+              <circle cx="385" cy="245" r="10" fill="#7C3AED" stroke="#EDE0FF" stroke-width="2.5"></circle>
+            </svg>
+
+            <!-- Yandex Maps UI Overlay -->
+            <div class="absolute top-4 left-4 px-3 py-1.5 rounded bg-surface-container/95 border border-outline-variant flex items-center gap-gutter-sm">
+              <span class="w-2 h-2 rounded-full bg-primary-container" aria-hidden="true"></span>
+              <span class="font-label text-label-sm text-on-surface">Яндекс Карты</span>
+            </div>
+
+            <div class="absolute bottom-4 left-4 right-4 sm:right-auto sm:w-80 p-gutter-md rounded bg-surface-container-low/95 border border-outline-variant flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-title text-title-md text-on-surface">Кальянная ПЕПЕЛ</p>
+                <p class="font-body text-body-sm text-on-surface-variant">Большая Никитская, 24/1 • Вход со двора</p>
+              </div>
+              <span class="font-mono text-mono-md text-secondary shrink-0">16:00–03:00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contacts" class="bg-surface-container-lowest py-12 border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col md:flex-row justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-sm">
+          <span class="font-display text-headline-md text-on-surface">ПЕПЕЛ</span>
+          <p class="font-body text-body-sm text-on-surface-variant text-balance">
+            Москва, ул. Большая Никитская, 24/1, цокольный этаж. Вход со двора.
+          </p>
+          <span class="font-label text-label-sm text-outline pt-gutter-xs">Строго 18+ • При себе иметь оригинал паспорта</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-outline">График работы</span>
+            <span class="font-mono text-mono-md text-on-surface tabular-nums">Пн–Вс: 16:00 – 03:00</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-outline">Бронь по телефону</span>
+            <a href="tel:+74957421890" class="font-mono text-mono-md text-on-surface hover:text-primary tabular-nums transition-colors duration-state-change">+7 (495) 742-18-90</a>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-outline">Связь</span>
+            <div class="flex items-center gap-gutter-md">
+              <button type="button" data-open-booking class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Telegram</button>
+              <button type="button" data-open-booking class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">ВКонтакте</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Booking Modal -->
+  <div id="booking-modal" hidden class="fixed inset-0 z-50 bg-scrim/75 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="w-full max-w-lg p-gutter-xl rounded-lg bg-surface-container border border-outline-variant flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <h2 id="booking-modal-title" class="font-headline text-headline-md text-on-surface">Бронирование стола</h2>
+          <p class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">Закрепим стол и подтвердим бронь за 5 минут.</p>
+        </div>
+        <button id="booking-modal-close" type="button" aria-label="Закрыть окно" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form id="booking-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Зона посадки</span>
+          <select id="booking-zone" class="w-full px-gutter-md py-3 rounded bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary font-body text-body-md">
+            <option value="Основной зал">Основной зал</option>
+            <option value="VIP-комната «Кедр»">VIP-комната «Кедр»</option>
+            <option value="Крытая веранда">Крытая веранда</option>
+          </select>
+        </label>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Время визита</span>
+            <select id="booking-time" class="w-full px-gutter-md py-3 rounded bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary font-mono text-mono-md tabular-nums">
+              <option value="Сегодня, 19:00">Сегодня, 19:00</option>
+              <option value="Сегодня, 20:30" selected>Сегодня, 20:30</option>
+              <option value="Сегодня, 22:00">Сегодня, 22:00</option>
+              <option value="Сегодня, 23:30">Сегодня, 23:30</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Гости</span>
+            <select id="booking-guests" class="w-full px-gutter-md py-3 rounded bg-surface-container-lowest text-on-surface border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary font-body text-body-md">
+              <option value="2 гостя">2 гостя</option>
+              <option value="4 гостя">4 гостя</option>
+              <option value="6–8 гостей">6–8 гостей</option>
+            </select>
+          </label>
+        </div>
+
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Телефон</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-title-md text-outline absolute left-3 pointer-events-none">call</span>
+            <input id="booking-phone" type="tel" required placeholder="+7 (999) 123-45-67" inputmode="tel" class="w-full pl-10 pr-gutter-md py-3 rounded bg-surface-container-lowest text-on-surface placeholder-outline border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary font-mono text-mono-md tabular-nums">
+          </div>
+        </label>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center px-gutter-lg py-3 rounded bg-primary-container text-on-primary-container hover:opacity-90 font-label text-label-lg">
+          <span data-design-text-token="label-lg">Закрепить стол</span>
+        </button>
+      </form>
+
+      <div id="booking-confirmation" hidden class="p-gutter-md rounded bg-surface-container-high border border-secondary/50 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">check_circle</span>
+          <p id="booking-confirmation-text" class="font-body text-body-md text-on-surface"></p>
+        </div>
+        <button type="button" id="booking-reset" class="font-label text-label-sm text-primary hover:underline">Изменить</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Island hamburger menu toggle
+      const menuToggle = document.getElementById('menu-toggle');
+      const islandNav = document.getElementById('island-nav');
+      menuToggle?.addEventListener('click', () => {
+        const isHidden = islandNav?.hidden;
+        if (islandNav) islandNav.hidden = !isHidden;
+        menuToggle.setAttribute('aria-expanded', String(Boolean(isHidden)));
+      });
+      islandNav?.querySelectorAll('a, button').forEach((el) => {
+        el.addEventListener('click', () => {
+          islandNav.hidden = true;
+          menuToggle?.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Menu category tabs
+      const menuTabs = document.querySelectorAll('[data-menu-tab]');
+      const menuPanels = {
+        hookah: document.getElementById('panel-hookah'),
+        tea: document.getElementById('panel-tea'),
+        snacks: document.getElementById('panel-snacks')
+      };
+
+      menuTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.menuTab;
+          menuTabs.forEach((t) => {
+            const active = t.dataset.menuTab === target;
+            t.setAttribute('aria-selected', String(active));
+            t.tabIndex = active ? 0 : -1;
+            t.className = active
+              ? 'px-gutter-md py-2 rounded bg-primary-container text-on-primary-container transition-colors duration-state-change'
+              : 'px-gutter-md py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change';
+          });
+          Object.entries(menuPanels).forEach(([key, panel]) => {
+            if (panel) panel.hidden = key !== target;
+          });
+        });
+      });
+
+      // Hookah strength filter chips
+      const strengthButtons = document.querySelectorAll('[data-strength-filter]');
+      const hookahCards = document.querySelectorAll('#hookah-grid > article');
+
+      strengthButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.strengthFilter;
+          strengthButtons.forEach((b) => {
+            const active = b.dataset.strengthFilter === filter;
+            b.className = active
+              ? 'px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface border border-primary font-label text-label-sm transition-colors duration-state-change'
+              : 'px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-sm transition-colors duration-state-change';
+          });
+          hookahCards.forEach((card) => {
+            card.hidden = filter !== 'all' && card.dataset.strength !== filter;
+          });
+        });
+      });
+
+      // Zone switcher tabs
+      const zoneTabs = document.querySelectorAll('[data-zone-tab]');
+      const zonePanels = {
+        main: document.getElementById('panel-zone-main'),
+        vip: document.getElementById('panel-zone-vip'),
+        veranda: document.getElementById('panel-zone-veranda')
+      };
+
+      zoneTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.zoneTab;
+          zoneTabs.forEach((t) => {
+            const active = t.dataset.zoneTab === target;
+            t.setAttribute('aria-selected', String(active));
+            t.tabIndex = active ? 0 : -1;
+            t.className = active
+              ? 'inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-surface-container-high text-on-surface border border-primary transition-colors duration-state-change'
+              : 'inline-flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface transition-colors duration-state-change';
+          });
+          Object.entries(zonePanels).forEach(([key, panel]) => {
+            if (panel) panel.hidden = key !== target;
+          });
+        });
+      });
+
+      // Booking Modal logic
+      const bookingModal = document.getElementById('booking-modal');
+      const bookingModalClose = document.getElementById('booking-modal-close');
+      const bookingZone = document.getElementById('booking-zone');
+      const bookingTime = document.getElementById('booking-time');
+      const bookingPhone = document.getElementById('booking-phone');
+      const bookingForm = document.getElementById('booking-form');
+      const confirmation = document.getElementById('booking-confirmation');
+      const confirmationText = document.getElementById('booking-confirmation-text');
+      const bookingReset = document.getElementById('booking-reset');
+
+      function openBooking(zone, time) {
+        if (zone && bookingZone) bookingZone.value = zone;
+        if (time && bookingTime) bookingTime.value = time;
+        if (bookingModal) bookingModal.hidden = false;
+        bookingPhone?.focus();
+      }
+
+      document.querySelectorAll('[data-open-booking]').forEach((btn) => {
+        btn.addEventListener('click', () => openBooking(btn.dataset.zone));
+      });
+      document.querySelectorAll('[data-quick-slot]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const [zone, time] = btn.dataset.quickSlot.split('|');
+          openBooking(zone, time);
+        });
+      });
+      document.querySelectorAll('[data-select-zone]').forEach((btn) => {
+        btn.addEventListener('click', () => openBooking(btn.dataset.selectZone));
+      });
+      bookingModalClose?.addEventListener('click', () => {
+        if (bookingModal) bookingModal.hidden = true;
+      });
+      bookingModal?.addEventListener('click', (e) => {
+        if (e.target === bookingModal) bookingModal.hidden = true;
+      });
+
+      bookingForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const zone = bookingZone?.value || 'Основной зал';
+        const time = bookingTime?.value || 'Сегодня, 20:30';
+        const guests = document.getElementById('booking-guests')?.value || '2 гостя';
+        const phone = bookingPhone?.value.trim() || '+7 (999) 123-45-67';
+        if (confirmationText) {
+          confirmationText.textContent = `Заявка принята: ${zone}, ${time}, ${guests}. Подтвердим по номеру ${phone} в течение 5 минут.`;
+        }
+        if (confirmation) confirmation.hidden = false;
+      });
+
+      bookingReset?.addEventListener('click', () => {
+        if (confirmation) confirmation.hidden = true;
+        bookingPhone?.focus();
+      });
+
+      // FAQ Accordion
+      document.querySelectorAll('[data-faq-toggle]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          const answer = btn.nextElementSibling;
+          const icon = btn.querySelector('.material-symbols-outlined');
+          btn.setAttribute('aria-expanded', String(!expanded));
+          if (answer) answer.hidden = expanded;
+          if (icon) icon.classList.toggle('rotate-180', !expanded);
+        });
+      });
+
+      // Copy address button
+      const copyBtn = document.getElementById('copy-address');
+      copyBtn?.addEventListener('click', () => {
+        copyBtn.textContent = 'Адрес скопирован';
+        setTimeout(() => { copyBtn.textContent = 'Скопировать адрес'; }, 2000);
+      });
+    })();
+  </script>
+
+
+</body></html>
